@@ -146,6 +146,26 @@ The EDA stage investigates:
 
 These findings describe the observed dataset and do not establish causal relationships.
 
+### EDA Visualizations
+
+#### Monthly Sales Trend
+![Monthly Sales Trend](assets/eda_charts/monthly_sales_trend.png)
+
+#### Total Units Sold by Category
+![Total Units Sold by Category](assets/eda_charts/total_units_sold_by_category.png)
+
+#### Total Units Sold by Store
+![Total Units Sold by Store](assets/eda_charts/total_unit_sold_by_store.png)
+
+#### Total Units Sold by Region
+![Total Units Sold by Region](assets/eda_charts/total_units_sold_by_region.png)
+
+#### Total Units Sold by Season
+![Total Units Sold by Season](assets/eda_charts/total_unit_sold_by_season.png)
+
+#### Demand Forecast vs Actual Units Sold
+![Demand Forecast vs Actual Units Sold](assets/eda_charts/demand_forcast_vs_actual_units_sold.png)
+
 ## Inventory KPI Analysis
 
 Inventory-related business indicators were created to evaluate stock conditions and inventory performance.
