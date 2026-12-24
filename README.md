@@ -324,6 +324,7 @@ retail-supply-chain-inventory-intelligence/
 │   └── processed/
 │
 ├── notebooks/
+│   ├── 01_Data_Inspection.ipynb
 │   ├── 02_Data_Cleaning.ipynb
 │   ├── 03_EDA.ipynb
 │   ├── 04_Inventory_KPI_Analysis.ipynb
@@ -334,16 +335,30 @@ retail-supply-chain-inventory-intelligence/
 │
 ├── outputs/
 │   ├── summary_tables/
+│   │   ├── inventory_status_summary.csv
+│   │   ├── store_inventory_summary.csv
+│   │   ├── category_inventory_summary.csv
+│   │   ├── inventory_coverage_summary.csv
+│   │   ├── category_inventory_kpi.csv
+│   │   ├── category_forecast_summary.csv
+│   │   └── store_forecast_summary.csv
+│   │
 │   └── analysis_results/
+│       ├── inventory_gap_analysis.csv
+│       ├── inventory_coverage_analysis.csv
+│       ├── sales_inventory_ratio_analysis.csv
+│       ├── shortage_severity_analysis.csv
+│       ├── shortage_by_store.csv
+│       ├── shortage_by_category.csv
+│       ├── seasonal_inventory_analysis.csv
+│       ├── weather_inventory_analysis.csv
+│       ├── forecast_error_analysis.csv
+│       ├── category_wise_mae.csv
+│       └── store_wise_mae.csv
 │
 ├── powerbi/
-│   ├── Retail_Inventory_Dashboard.pbix
-│   └── dashboard_screenshots/
 │
 ├── docs/
-│   ├── BRD.pdf
-│   ├── Project_Report.pdf
-│   └── Project_Presentation.pptx
 │
 ├── README.md
 ├── requirements.txt
