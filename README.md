@@ -216,6 +216,17 @@ These are analytical inventory indicators, not confirmed real-world stockouts or
 
 The demand forecast evaluation compares actual sales with the dataset-provided demand forecast.
 
+### Demand Forecasting Evaluation Visualizations
+
+#### Forecast Error Distribution
+![Forecast Error Distribution](assets/forecast_charts/distribution_forecast_error.png)
+
+#### Monthly Average Actual Sales vs Demand Forecast
+![Monthly Average Actual Sales vs Demand Forecast](assets/forecast_charts/monthly_avg_actual_sales_vs_demand_forecast.png)
+
+#### Actual Sales vs Demand Forecast
+![Actual Sales vs Demand Forecast](assets/forecast_charts/actual_sales_vs_demand_forecast.png)
+
 ### Evaluation Metrics
 
 - Mean Forecast Error
