@@ -192,6 +192,26 @@ Inventory-related business indicators were created to evaluate stock conditions 
 
 These are analytical inventory indicators, not confirmed real-world stockouts or optimized replenishment decisions.
 
+### Inventory KPI Visualizations
+
+#### Store-wise Potential Stock Shortage
+![Store-wise Potential Stock Shortage](assets/inventory_charts/store_wise_potential_stock_shortage.png)
+
+#### Category-wise Average Inventory vs Units Sold
+![Category-wise Average Inventory vs Units Sold](assets/inventory_charts/category_wise_avg_inventory_vs_unit_sold.png)
+
+#### Store-wise Sales to Inventory Ratio
+![Store-wise Sales to Inventory Ratio](assets/inventory_charts/store_wise_sales_to_inventory_ratio.png)
+
+#### Inventory Coverage Status Distribution
+![Inventory Coverage Status Distribution](assets/inventory_charts/inventory_coverage_status_distribution.png)
+
+#### Inventory Status by Product Category
+![Inventory Status by Product Category](assets/inventory_charts/inventory_status_by_product_category.png)
+
+#### Inventory Status Distribution
+![Inventory Status Distribution](assets/inventory_charts/inventory_status_distribution.png)
+
 ## Demand Forecast Evaluation
 
 The demand forecast evaluation compares actual sales with the dataset-provided demand forecast.
