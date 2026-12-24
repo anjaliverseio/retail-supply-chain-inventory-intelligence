@@ -268,6 +268,42 @@ The SQL analysis includes:
 
 These queries demonstrate how SQL can be used to extract business insights from structured retail data.
 
+## Analysis Outputs
+
+The project includes exported CSV files containing summary tables and analytical results generated during Python-based inventory KPI analysis and demand forecast evaluation.
+
+These outputs provide structured results that can be reviewed independently of the Jupyter Notebooks and reused for reporting and visualization.
+
+### Summary Tables
+
+The `outputs/summary_tables/` directory contains:
+
+- Inventory status distribution
+- Store-wise inventory summary
+- Category-wise inventory summary
+- Inventory coverage status
+- Category inventory KPI summary
+- Category-wise forecast summary
+- Store-wise forecast summary
+
+### Analysis Results
+
+The `outputs/analysis_results/` directory contains:
+
+- Inventory gap statistical analysis
+- Inventory coverage analysis
+- Sales-to-inventory ratio analysis
+- Potential shortage severity analysis
+- Potential shortages by store and category
+- Seasonal inventory analysis
+- Weather-based inventory analysis
+- Forecast error statistical analysis
+- Category-wise Mean Absolute Error (MAE)
+- Store-wise Mean Absolute Error (MAE)
+
+These exported results support further business analysis, reporting, and future Power BI dashboard development.
+
+
 ## Power BI Dashboard
 
 An interactive Power BI dashboard is planned to present key project findings in a business-friendly format.
