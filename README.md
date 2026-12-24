@@ -303,6 +303,12 @@ The `outputs/analysis_results/` directory contains:
 
 These exported results support further business analysis, reporting, and future Power BI dashboard development.
 
+## 📄 Project Documentation
+
+- [Business Requirement Document (BRD)](docs/Retail_Supply_Chain_Inventory_Intelligence_BRD.pdf)
+- [Project Report](docs/Retail_Supply_Chain_Inventory_Intelligence_Project_Report.pdf)
+- [Project Presentation](docs/Retail_Supply_Chain_Inventory_Intelligence_Presentation.pptx)
+
 
 ## Power BI Dashboard
 
